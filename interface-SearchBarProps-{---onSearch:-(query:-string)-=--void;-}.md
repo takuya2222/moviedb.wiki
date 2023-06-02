@@ -1,6 +1,8 @@
 interface SearchBarProps {
   onSearch: (query: string) => void;
 }はどういう意味ですか
+
+
 ChatGPT
 interface SearchBarPropsは、TypeScriptにおけるインターフェース（Interface）の定義です。
 
