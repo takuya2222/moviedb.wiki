@@ -1,4 +1,14 @@
 response.dataは既に配列で保持されている
 →検索した情報response.data.resultsがreturnされてsearchMoviesに保持される
 →searchMoviesがMovieSearch.tsxでimportされる
+→①resultsに保持され、それがsetMoviesに渡され、useStateによりmoviesが更新される
+→②onSearch（他でいうtitleと同じ働き。titleは文字を持つのに対し、onSearchは関数handleSearchを持つ）によりhandleSearchが
+SearchBar.tsxに渡される。
 →
+
+
+
+SearchBar.tsxで検索されたワード（query）がhandleSubmitによりonSearchに乗ってMovieSearch.tsxに渡される
+→MovieSearch.tsxでは<SearchBar onSearch={handleSearch} />の様にしてhandleSearchに検索したワードqueryが渡される
+→関数handleSearch内ではconst results = await searchMovies(query);があるので検索したワードqueryがAPIを叩いてmoviedatabaseで
+調べられることになる。
