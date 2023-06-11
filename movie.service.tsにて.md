@@ -1,0 +1,4 @@
+response.dataは既に配列で保持されている
+→検索した情報response.data.resultsがreturnされてsearchMoviesに保持される
+→searchMoviesがMovieSearch.tsxでimportされる
+→
