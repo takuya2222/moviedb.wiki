@@ -9,6 +9,6 @@ SearchBar.tsxに渡される。
 
 
 SearchBar.tsxで検索されたワード（query）がhandleSubmitによりonSearchに乗ってMovieSearch.tsxに渡される
-→MovieSearch.tsxでは<SearchBar onSearch={handleSearch} />の様にしてhandleSearchに検索したワードqueryが渡される
+→MovieSearch.tsxではSearchBar onSearch={handleSearch} の様にしてhandleSearchに検索したワードqueryが渡される
 →関数handleSearch内ではconst results = await searchMovies(query);があるので検索したワードqueryがAPIを叩いてmoviedatabaseで
 調べられることになる。
