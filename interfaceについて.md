@@ -1,0 +1,3 @@
+propsについてtypescriptで型を定義する。
+なのでMovieSearch.tsxではinterfaceで定義しない。（親コンポーネントだから）
+子コンポーネントのMovieCard.tsxとSearchBar.tsxはある。
